@@ -1,0 +1,2 @@
+# KB17776_IgrDataChart_seriesMouseEnter
+IgrDataChart – ホバーしたシリーズの情報を取得したい
